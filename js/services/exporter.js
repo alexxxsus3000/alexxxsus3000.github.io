@@ -1,21 +1,272 @@
 // js/services/exporter.js
-// Генерация и скачивание автономного HTML-файла с личным или глобальным рейтингом
+// Генерация красивого PNG-постера с пьедесталом ТОП-3 и списком до 30 мест
 
-import { escapeHtml, formatTime } from "../ui/dom.js";
+import { CONFIG } from "../config.js";
+import { formatTime } from "../ui/dom.js";
 import { isTelegramMiniApp } from "./telegram.js";
 
-async function downloadHtmlFile(htmlContent, fileName, shareTitle = "BubbleQuiz") {
-  const blob = new Blob([htmlContent], { type: "text/html;charset=utf-8" });
+const imageCache = new Map();
 
-  // В Telegram WebView <a download="blob:..."> часто блокируется — пробуем Web Share API с файлом
+function loadImageCached(src) {
+  if (!src) return Promise.resolve(null);
+  if (imageCache.has(src)) return imageCache.get(src);
+
+  const promise = new Promise((resolve) => {
+    const img = new Image();
+    img.crossOrigin = "anonymous";
+    img.onload = () => resolve(img);
+    img.onerror = () => resolve(null);
+    img.src = src;
+  });
+
+  imageCache.set(src, promise);
+  return promise;
+}
+
+function resolveImageUrl(item) {
+  if (item?.bubbleImage) return item.bubbleImage;
+  if (item?.image) return item.image;
+  const file = String(item?.imageUrl || "").trim();
+  if (!file) return "";
+  if (file.includes("/")) return file;
+  const folder = String(CONFIG.imagesFolder || "assets/images/splashGenshin/webp").replace(
+    /\/+$/,
+    ""
+  );
+  return `${folder}/${file}`;
+}
+
+function drawRoundedRect(ctx, x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.roundRect(x, y, w, h, r);
+  ctx.closePath();
+}
+
+function drawCircularAvatar(ctx, img, sprite, cx, cy, radius, borderColor, borderWidth = 3) {
+  ctx.save();
+  ctx.beginPath();
+  ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+  ctx.closePath();
+  ctx.fillStyle = "#233048";
+  ctx.fill();
+  ctx.clip();
+
+  if (img) {
+    if (sprite && sprite.atlas && sprite.cols > 0 && sprite.rows > 0) {
+      const cellW = img.naturalWidth / sprite.cols;
+      const cellH = img.naturalHeight / sprite.rows;
+      const sx = sprite.col * cellW;
+      const sy = sprite.row * cellH;
+      ctx.drawImage(img, sx, sy, cellW, cellH, cx - radius, cy - radius, radius * 2, radius * 2);
+    } else {
+      const size = Math.min(img.naturalWidth, img.naturalHeight);
+      const sx = (img.naturalWidth - size) / 2;
+      const sy = (img.naturalHeight - size) / 2;
+      ctx.drawImage(img, sx, sy, size, size, cx - radius, cy - radius, radius * 2, radius * 2);
+    }
+  }
+  ctx.restore();
+
+  ctx.save();
+  ctx.beginPath();
+  ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+  ctx.lineWidth = borderWidth;
+  ctx.strokeStyle = borderColor;
+  ctx.stroke();
+  ctx.restore();
+}
+
+function truncateText(ctx, text, maxWidth) {
+  const str = String(text || "");
+  if (ctx.measureText(str).width <= maxWidth) return str;
+  let trimmed = str;
+  while (trimmed.length > 1 && ctx.measureText(`${trimmed}…`).width > maxWidth) {
+    trimmed = trimmed.slice(0, -1);
+  }
+  return `${trimmed}…`;
+}
+
+async function renderPosterCanvas({ title, subtitle, items, isGlobal, localCharacters = [] }) {
+  const topItems = items.slice(0, 30);
+  const restItems = topItems.slice(3);
+  const rowsCount = Math.ceil(restItems.length / 2);
+
+  const width = 900;
+  const headerH = 130;
+  const podiumH = topItems.length > 0 ? 270 : 40;
+  const rowH = 58;
+  const listPaddingTop = restItems.length > 0 ? 20 : 0;
+  const footerH = 56;
+  const height = headerH + podiumH + listPaddingTop + rowsCount * rowH + footerH;
+
+  const canvas = document.createElement("canvas");
+  canvas.width = width;
+  canvas.height = height;
+  const ctx = canvas.getContext("2d");
+
+  // Фон
+  const bgGrad = ctx.createLinearGradient(0, 0, width, height);
+  bgGrad.addColorStop(0, "#171f2e");
+  bgGrad.addColorStop(0.55, "#1f283b");
+  bgGrad.addColorStop(1, "#27263c");
+  ctx.fillStyle = bgGrad;
+  ctx.fillRect(0, 0, width, height);
+
+  // Декоративные пузыри на фоне
+  const decoBubbles = [
+    { x: 110, y: 140, r: 95, a: 0.06 },
+    { x: 800, y: 190, r: 120, a: 0.05 },
+    { x: 760, y: height - 140, r: 105, a: 0.05 }
+  ];
+  for (const b of decoBubbles) {
+    ctx.beginPath();
+    ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(127, 167, 247, ${b.a})`;
+    ctx.fill();
+  }
+
+  // Шапка
+  ctx.textAlign = "center";
+  ctx.fillStyle = "#eef3fb";
+  ctx.font = '800 40px "Segoe UI", system-ui, sans-serif';
+  ctx.fillText(title, width / 2, 64);
+
+  ctx.fillStyle = "#9eb0ca";
+  ctx.font = '600 20px "Segoe UI", system-ui, sans-serif';
+  ctx.fillText(subtitle, width / 2, 102);
+
+  // Предзагрузка картинок для топ-30
+  const localByName = new Map(
+    localCharacters.map((c) => [String(c.name || "").trim().toLowerCase(), c])
+  );
+
+  const resolvedAssets = await Promise.all(
+    topItems.map(async (item) => {
+      const localMatch = localByName.get(String(item.name || "").trim().toLowerCase());
+      const sprite = item.sprite || localMatch?.sprite || null;
+      const src = sprite?.atlas || resolveImageUrl(item);
+      const img = await loadImageCached(src);
+      return { item, sprite, img };
+    })
+  );
+
+  // Пьедестал ТОП-3
+  if (resolvedAssets.length > 0) {
+    const podiumSlots = [
+      { idx: 1, x: width / 2 - 235, y: 275, r: 58, color: "#cbd5e1", medal: "🥈 #2" },
+      { idx: 0, x: width / 2, y: 245, r: 74, color: "#e5b346", medal: "🥇 #1" },
+      { idx: 2, x: width / 2 + 235, y: 285, r: 54, color: "#d97706", medal: "🥉 #3" }
+    ];
+
+    for (const slot of podiumSlots) {
+      const entry = resolvedAssets[slot.idx];
+      if (!entry) continue;
+
+      // Свечение под 1 местом
+      if (slot.idx === 0) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(slot.x, slot.y, slot.r + 12, 0, Math.PI * 2);
+        ctx.fillStyle = "rgba(229, 179, 70, 0.14)";
+        ctx.fill();
+        ctx.restore();
+      }
+
+      drawCircularAvatar(ctx, entry.img, entry.sprite, slot.x, slot.y, slot.r, slot.color, 4);
+
+      ctx.textAlign = "center";
+      ctx.fillStyle = slot.color;
+      ctx.font = '800 18px "Segoe UI", system-ui, sans-serif';
+      ctx.fillText(slot.medal, slot.x, slot.y - slot.r - 12);
+
+      ctx.fillStyle = "#eef3fb";
+      ctx.font = '700 20px "Segoe UI", system-ui, sans-serif';
+      ctx.fillText(truncateText(ctx, entry.item.name, 190), slot.x, slot.y + slot.r + 28);
+
+      if (isGlobal) {
+        ctx.fillStyle = "#a9c6ff";
+        ctx.font = '700 15px "Segoe UI", system-ui, sans-serif';
+        ctx.fillText(
+          `${Number(entry.item.globalScore || 0).toFixed(1)} очк.`,
+          slot.x,
+          slot.y + slot.r + 50
+        );
+      }
+    }
+  }
+
+  // Список #4..#30 в 2 колонки
+  const startY = headerH + podiumH + listPaddingTop;
+  const colW = 404;
+  const colGap = 24;
+  const leftX = (width - (colW * 2 + colGap)) / 2;
+
+  for (let i = 0; i < restItems.length; i++) {
+    const entry = resolvedAssets[i + 3];
+    const rank = isGlobal ? i + 4 : entry.item.sessionScore || i + 4;
+    const col = i % 2;
+    const row = Math.floor(i / 2);
+
+    const cardX = leftX + col * (colW + colGap);
+    const cardY = startY + row * rowH;
+
+    drawRoundedRect(ctx, cardX, cardY, colW, 48, 14);
+    ctx.fillStyle = "rgba(37, 50, 75, 0.72)";
+    ctx.fill();
+    ctx.lineWidth = 1;
+    ctx.strokeStyle = "rgba(148, 173, 212, 0.18)";
+    ctx.stroke();
+
+    // Номер места
+    ctx.textAlign = "left";
+    ctx.fillStyle = "#9eb0ca";
+    ctx.font = '800 16px "Segoe UI", system-ui, sans-serif';
+    ctx.fillText(`#${rank}`, cardX + 14, cardY + 30);
+
+    // Аватар
+    drawCircularAvatar(
+      ctx,
+      entry.img,
+      entry.sprite,
+      cardX + 74,
+      cardY + 24,
+      17,
+      "rgba(148, 173, 212, 0.35)",
+      1.5
+    );
+
+    // Имя
+    ctx.fillStyle = "#e6edf7";
+    ctx.font = '700 17px "Segoe UI", system-ui, sans-serif';
+    ctx.fillText(truncateText(ctx, entry.item.name, 200), cardX + 102, cardY + 30);
+
+    // Очки справа (для глобального)
+    if (isGlobal) {
+      ctx.textAlign = "right";
+      ctx.fillStyle = "#a9c6ff";
+      ctx.font = '700 15px "Segoe UI", system-ui, sans-serif';
+      ctx.fillText(Number(entry.item.globalScore || 0).toFixed(1), cardX + colW - 14, cardY + 30);
+    }
+  }
+
+  // Водяной знак внизу
+  ctx.textAlign = "center";
+  ctx.fillStyle = "rgba(158, 176, 202, 0.65)";
+  ctx.font = '600 14px "Segoe UI", system-ui, sans-serif';
+  ctx.fillText("BubbleQuiz • alexxxsus3000.github.io", width / 2, height - 22);
+
+  return canvas;
+}
+
+async function shareOrDownloadCanvas(canvas, fileName, shareTitle) {
+  const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/png"));
+  if (!blob) throw new Error("Canvas toBlob failed");
+
   if (isTelegramMiniApp() && typeof navigator.share === "function") {
     try {
-      const file = new File([blob], fileName, { type: "text/html;charset=utf-8" });
+      const file = new File([blob], fileName, { type: "image/png" });
       if (!navigator.canShare || navigator.canShare({ files: [file] })) {
-        await navigator.share({
-          title: shareTitle,
-          files: [file]
-        });
+        await navigator.share({ title: shareTitle, files: [file] });
         return { method: "share" };
       }
     } catch (err) {
@@ -25,175 +276,36 @@ async function downloadHtmlFile(htmlContent, fileName, shareTitle = "BubbleQuiz"
     }
   }
 
-  // Стандартное скачивание для браузеров
-  try {
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement("a");
-    link.href = url;
-    link.download = fileName;
-    link.rel = "noopener";
-    document.body.appendChild(link);
-    link.click();
-    link.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 1500);
-    if (!isTelegramMiniApp()) {
-      return { method: "download" };
-    }
-  } catch (_) {}
-
-  // Запасной вариант для WebView: копирование HTML в буфер обмена
-  if (navigator.clipboard?.writeText) {
-    await navigator.clipboard.writeText(htmlContent);
-    return { method: "clipboard" };
-  }
-
-  throw new Error("Download and clipboard are not supported in this WebView");
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = fileName;
+  link.rel = "noopener";
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1500);
+  return { method: "download" };
 }
 
-function buildStandaloneTopHtml({ pageTitle, heading, metaLine, columns, rows }) {
-  const thHtml = columns.map((col) => `<th>${escapeHtml(col)}</th>`).join("");
-  const trHtml = rows
-    .map(
-      (cells) =>
-        "<tr>" +
-        cells
-          .map((cell, i) => `<td class="${i === 0 ? "rank-col" : ""}">${cell}</td>`)
-          .join("") +
-        "</tr>"
-    )
-    .join("");
-
-  return `<!DOCTYPE html>
-<html lang="ru">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>${escapeHtml(pageTitle)}</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 32px 16px;
-      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
-      background: linear-gradient(145deg, #171f2e 0%, #27263c 100%);
-      color: #e6edf7;
-      min-height: 100vh;
-    }
-    .card {
-      max-width: 760px;
-      margin: 0 auto;
-      background: #1e283c;
-      border: 1.5px solid rgba(148, 173, 212, 0.24);
-      border-radius: 24px;
-      overflow: hidden;
-      box-shadow: 0 16px 36px rgba(7, 11, 20, 0.45);
-    }
-    .header {
-      padding: 24px;
-      background: #25324b;
-      border-bottom: 1px solid rgba(148, 173, 212, 0.2);
-      text-align: center;
-    }
-    h1 {
-      margin: 0 0 8px;
-      font-size: 1.75rem;
-    }
-    .meta {
-      color: #9eb0ca;
-      font-size: 0.95rem;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-    }
-    th, td {
-      padding: 12px 16px;
-      border-bottom: 1px solid rgba(148, 173, 212, 0.14);
-      text-align: left;
-    }
-    th {
-      color: #9eb0ca;
-      font-size: 0.85rem;
-      background: rgba(20, 28, 44, 0.55);
-    }
-    tr:last-child td {
-      border-bottom: none;
-    }
-    .rank-col {
-      font-weight: 800;
-      width: 76px;
-    }
-    .name-cell {
-      font-weight: 700;
-      font-size: 1rem;
-    }
-    .badge {
-      display: inline-block;
-      padding: 4px 12px;
-      border-radius: 999px;
-      background: rgba(88, 139, 240, 0.22);
-      color: #a9c6ff;
-      font-weight: 800;
-      font-size: 0.88rem;
-    }
-  </style>
-</head>
-<body>
-  <div class="card">
-    <div class="header">
-      <h1>${escapeHtml(heading)}</h1>
-      <div class="meta">${escapeHtml(metaLine)}</div>
-    </div>
-    <table>
-      <thead><tr>${thHtml}</tr></thead>
-      <tbody>${trHtml}</tbody>
-    </table>
-  </div>
-</body>
-</html>`;
+export async function exportPersonalTopImage(list, gameSeconds, localCharacters = []) {
+  const canvas = await renderPosterCanvas({
+    title: "🏆 BubbleQuiz — Мой ТОП",
+    subtitle: `Время: ${formatTime(gameSeconds)} • Персонажей: ${list.length}`,
+    items: list,
+    isGlobal: false,
+    localCharacters
+  });
+  return shareOrDownloadCanvas(canvas, "BubbleQuiz-My-Top.png", "BubbleQuiz — Мой ТОП");
 }
 
-export async function exportPersonalTopHtml(list, gameSeconds) {
-  const rows = list.map((c, idx) => {
-    const rank = c.sessionScore || idx + 1;
-    const medal = rank === 1 ? "🥇" : rank === 2 ? "🥈" : rank === 3 ? "🥉" : `#${rank}`;
-    return [
-      escapeHtml(medal),
-      `<span class="name-cell">${escapeHtml(c.name)}</span>`,
-      `<span class="badge">#${rank}</span>`
-    ];
+export async function exportGlobalTopImage(list, totalRuns, localCharacters = []) {
+  const canvas = await renderPosterCanvas({
+    title: "🌐 BubbleQuiz — Глобальный ТОП",
+    subtitle: `Участников: ${Number(totalRuns) || 0} • Персонажей: ${list.length}`,
+    items: list,
+    isGlobal: true,
+    localCharacters
   });
-
-  const html = buildStandaloneTopHtml({
-    pageTitle: "BubbleQuiz — Мой ТОП",
-    heading: "🏆 BubbleQuiz — Ваш Рейтинг",
-    metaLine: `Время прохождения: ${formatTime(gameSeconds)} • Персонажей: ${rows.length}`,
-    columns: ["#", "Персонаж", "Ранг"],
-    rows
-  });
-
-  return downloadHtmlFile(html, "BubbleQuiz-My-Top.html", "BubbleQuiz — Мой ТОП");
-}
-
-export async function exportGlobalTopHtml(list, totalRuns) {
-  const rows = list.map((c, idx) => {
-    const rank = idx + 1;
-    const medal = rank === 1 ? "🥇" : rank === 2 ? "🥈" : rank === 3 ? "🥉" : `#${rank}`;
-    return [
-      escapeHtml(medal),
-      `<span class="name-cell">${escapeHtml(c.name)}</span>`,
-      `<span class="badge">${Number(c.globalScore || 0).toFixed(1)}</span>`,
-      escapeHtml(String(Number(c.totalVotes || 0)))
-    ];
-  });
-
-  const html = buildStandaloneTopHtml({
-    pageTitle: "BubbleQuiz — Глобальный Рейтинг",
-    heading: "🌐 BubbleQuiz — Глобальный Рейтинг",
-    metaLine: `Всего участников: ${Number(totalRuns) || 0} • Персонажей: ${rows.length}`,
-    columns: ["Место", "Персонаж", "Очки", "Голоса"],
-    rows
-  });
-
-  return downloadHtmlFile(html, "BubbleQuiz-Global-Top.html", "BubbleQuiz — Глобальный Рейтинг");
+  return shareOrDownloadCanvas(canvas, "BubbleQuiz-Global-Top.png", "BubbleQuiz — Глобальный ТОП");
 }

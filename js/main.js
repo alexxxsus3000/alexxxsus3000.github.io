@@ -5,7 +5,7 @@ import { GAME_CONFIG } from "./config.js";
 import { BubblePhysics } from "./core/bubblePhysics.js";
 import { RatingLogic } from "./core/ratingLogic.js";
 import { AudioManager } from "./services/audio.js";
-import { exportGlobalTopHtml, exportPersonalTopHtml } from "./services/exporter.js";
+import { exportGlobalTopImage, exportPersonalTopImage } from "./services/exporter.js";
 import { loadManifestCharacters } from "./services/manifest.js";
 import { clearSessionBackup, saveSessionBackup } from "./services/sessionBackup.js";
 import {
@@ -454,14 +454,10 @@ async function handleSavePersonalHtml() {
   }
 
   try {
-    const res = await exportPersonalTopHtml(sourceList, state.gameSeconds);
-    if (res?.method === "clipboard") {
-      state.statusMessage = "HTML-код личного ТОПа скопирован в буфер обмена.";
-      showPersonalResultsView(state.lastSessionResults);
-    }
+    await exportPersonalTopImage(sourceList, state.gameSeconds, state.allCharacters);
   } catch (err) {
-    console.error("[ExportHTML]", err);
-    state.statusMessage = "Не удалось скачать HTML-файл в этом браузере.";
+    console.error("[ExportPNG]", err);
+    state.statusMessage = "Не удалось сохранить картинку ТОПа в этом браузере.";
     showPersonalResultsView(state.lastSessionResults);
   }
 }
@@ -489,14 +485,10 @@ async function handleSaveGlobalHtml() {
   }
 
   try {
-    const res = await exportGlobalTopHtml(list, runs);
-    if (res?.method === "clipboard") {
-      state.statusMessage = "HTML-код глобального ТОПа скопирован в буфер обмена.";
-      showPersonalResultsView(state.lastSessionResults);
-    }
+    await exportGlobalTopImage(list, runs, state.allCharacters);
   } catch (err) {
-    console.error("[ExportHTML]", err);
-    state.statusMessage = "Не удалось скачать HTML-файл в этом браузере.";
+    console.error("[ExportPNG]", err);
+    state.statusMessage = "Не удалось сохранить картинку глобального ТОПа в этом браузере.";
     showPersonalResultsView(state.lastSessionResults);
   }
 }
