@@ -11,6 +11,7 @@ import { clearSessionBackup, saveSessionBackup } from "./services/sessionBackup.
 import {
   fetchGlobalCharacters,
   fetchTotalRuns,
+  fetchUserSubmission,
   saveSessionToGlobalRating
 } from "./services/storage.js";
 import {
@@ -61,6 +62,7 @@ const state = {
   statusMessage: "",
   resultsViewMode: "personal",
   hasSubmittedCurrentSession: false,
+  hasPreviousSubmission: false,
   isSubmittingGlobal: false,
   pointerStart: null,
   suppressNextBubbleClick: false
@@ -355,7 +357,7 @@ function showPersonalResultsView(list = state.lastSessionResults) {
   renderPersonalResults(list, state);
 }
 
-function finishSessionAndShowTop() {
+async function finishSessionAndShowTop() {
   clearSessionBackup();
   stopActiveGameplay();
 
@@ -366,9 +368,18 @@ function finishSessionAndShowTop() {
   state.lastScoredItems = scoredItems;
   state.hasSubmittedCurrentSession = false;
   state.isSubmittingGlobal = false;
+
+  const voterKey = getVoterKey();
+  if (voterKey && sessionList.length > 0) {
+    const prev = await fetchUserSubmission(voterKey).catch(() => null);
+    state.hasPreviousSubmission = Boolean(prev?.entries);
+  }
+
   state.statusMessage =
     sessionList.length > 0
-      ? "Сессия завершена. Вы можете отправить этот ТОП в общий рейтинг или начать заново."
+      ? state.hasPreviousSubmission
+        ? "Ваш ТОП уже есть в общем рейтинге. Вы можете обновить его или начать заново (прошлые данные сессии сотрутся)."
+        : "Сессия завершена. Вы можете отправить этот ТОП в общий рейтинг или начать заново."
       : "";
 
   showPersonalResultsView(state.lastSessionResults);
@@ -421,6 +432,7 @@ async function handleSendCurrentTopToGlobal() {
     );
     if (syncRes.ok) {
       state.hasSubmittedCurrentSession = true;
+      state.hasPreviousSubmission = true;
       state.statusMessage = syncRes.updated
         ? "Ваш ТОП в общем рейтинге обновлён (предыдущий голос заменён)!"
         : "ТОП отправлен в общий рейтинг!";

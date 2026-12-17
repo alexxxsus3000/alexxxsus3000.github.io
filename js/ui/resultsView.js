@@ -33,6 +33,7 @@ export function syncDecisionBar({
   resultsViewMode,
   lastSessionResults,
   hasSubmittedCurrentSession,
+  hasPreviousSubmission,
   isSubmittingGlobal
 }) {
   if (!els.decisionBar) return;
@@ -47,9 +48,13 @@ export function syncDecisionBar({
 
   if (els.sendGlobalBtn) {
     els.sendGlobalBtn.disabled = isSubmittingGlobal;
-    els.sendGlobalBtn.textContent = isSubmittingGlobal
-      ? "Отправка..."
-      : "Отправить в общий рейтинг";
+    if (isSubmittingGlobal) {
+      els.sendGlobalBtn.textContent = "Отправка...";
+    } else {
+      els.sendGlobalBtn.textContent = hasPreviousSubmission
+        ? "Обновить мой ТОП"
+        : "Отправить в общий рейтинг";
+    }
   }
   if (els.keepLocalOnlyBtn) {
     els.keepLocalOnlyBtn.disabled = isSubmittingGlobal;
@@ -58,7 +63,9 @@ export function syncDecisionBar({
     els.restartSessionBtn.disabled = isSubmittingGlobal;
   }
   if (els.decisionText && !isSubmittingGlobal) {
-    els.decisionText.textContent = "Отправить этот ТОП в общий рейтинг?";
+    els.decisionText.textContent = hasPreviousSubmission
+      ? "Вы уже отправляли ТОП ранее. Повторная отправка или новая игра перезапишет прошлые данные."
+      : "Отправить этот ТОП в общий рейтинг?";
   }
 }
 
