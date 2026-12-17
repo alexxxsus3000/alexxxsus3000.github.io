@@ -379,11 +379,30 @@ body {
   height: 100%;
 }
 
+.game-progress-track {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: rgba(19, 27, 42, 0.65);
+  z-index: 8;
+  pointer-events: none;
+}
+
+.game-progress-fill {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #4b79d6 0%, #34a180 100%);
+  transition: width 0.25s ease;
+}
+
 .soap-bubble {
   position: absolute;
   left: 0;
   bottom: -150px;
   will-change: transform;
+  backface-visibility: hidden;
   pointer-events: auto;
   cursor: pointer;
   touch-action: manipulation;
@@ -636,6 +655,34 @@ body {
   color: #ffffff;
   background: linear-gradient(135deg, #4b79d6 0%, #6567d4 100%);
   cursor: pointer;
+}
+
+.confirm-modal__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.poster-modal {
+  max-width: 560px;
+}
+
+.poster-preview-wrap {
+  max-height: 55dvh;
+  overflow-y: auto;
+  margin-bottom: 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border-soft);
+  background: #141c2c;
+}
+
+.poster-preview-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  user-select: auto;
+  -webkit-touch-callout: default;
 }
 
 /* 6. Экран результатов */

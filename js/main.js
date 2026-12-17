@@ -85,11 +85,16 @@ function navigateToScreen(name) {
 }
 
 function updateHudStats() {
+  const total = state.allCharacters.length;
   const favCount = state.allCharacters.filter((c) => c.isFavorite).length;
   const poolCount = state.allCharacters.filter((c) => !c.isFavorite && !c.isDropped).length;
   if (els.favCount) els.favCount.textContent = String(favCount);
   if (els.poolCount) els.poolCount.textContent = String(poolCount);
   if (els.timer) els.timer.textContent = formatTime(state.gameSeconds);
+  if (els.gameProgressFill) {
+    const pct = total > 0 ? Math.round(((total - poolCount) / total) * 100) : 0;
+    els.gameProgressFill.style.width = `${Math.max(0, Math.min(100, pct))}%`;
+  }
 }
 
 function persistBackupIfRunning() {
@@ -455,6 +460,48 @@ function handleKeepLocalOnly() {
   showPersonalResultsView(state.lastSessionResults);
 }
 
+function openPosterModal({ dataUrl, fileName }) {
+  if (!els.posterBackdrop || !els.posterImg) return;
+  els.posterImg.src = dataUrl;
+  if (els.posterDownloadBtn) {
+    els.posterDownloadBtn.href = dataUrl;
+    els.posterDownloadBtn.download = fileName || "BubbleQuiz-Top.png";
+  }
+  els.posterBackdrop.classList.add("is-open");
+}
+
+function closePosterModal() {
+  els.posterBackdrop?.classList.remove("is-open");
+}
+
+function closeFinishConfirmModal() {
+  els.finishConfirmBackdrop?.classList.remove("is-open");
+}
+
+function requestFinishGame() {
+  const remainingPool = state.allCharacters.filter((c) => !c.isFavorite && !c.isDropped).length;
+  const pendingDuels = rating.insertionTasks.length;
+
+  if (remainingPool === 0 && pendingDuels === 0) {
+    finishSessionAndShowTop();
+    return;
+  }
+
+  pauseGameplay();
+  const parts = [];
+  if (remainingPool > 0) {
+    parts.push(`Осталось персонажей в пуле: ${remainingPool}`);
+  }
+  if (pendingDuels > 0) {
+    parts.push(`Незавершённых дуэлей: ${pendingDuels}`);
+  }
+
+  if (els.finishConfirmText) {
+    els.finishConfirmText.textContent = `${parts.join(". ")}. Вы уверены, что хотите завершить игру сейчас?`;
+  }
+  els.finishConfirmBackdrop?.classList.add("is-open");
+}
+
 async function handleSavePersonalHtml() {
   const sourceList =
     state.lastSessionResults.length > 0 ? state.lastSessionResults : rating.rankedList;
@@ -466,10 +513,11 @@ async function handleSavePersonalHtml() {
   }
 
   try {
-    await exportPersonalTopImage(sourceList, state.gameSeconds, state.allCharacters);
+    const res = await exportPersonalTopImage(sourceList, state.gameSeconds, state.allCharacters);
+    openPosterModal(res);
   } catch (err) {
     console.error("[ExportPNG]", err);
-    state.statusMessage = "Не удалось сохранить картинку ТОПа в этом браузере.";
+    state.statusMessage = "Не удалось создать картинку ТОПа в этом браузере.";
     showPersonalResultsView(state.lastSessionResults);
   }
 }
@@ -497,10 +545,11 @@ async function handleSaveGlobalHtml() {
   }
 
   try {
-    await exportGlobalTopImage(list, runs, state.allCharacters);
+    const res = await exportGlobalTopImage(list, runs, state.allCharacters);
+    openPosterModal(res);
   } catch (err) {
     console.error("[ExportPNG]", err);
-    state.statusMessage = "Не удалось сохранить картинку глобального ТОПа в этом браузере.";
+    state.statusMessage = "Не удалось создать картинку глобального ТОПа в этом браузере.";
     showPersonalResultsView(state.lastSessionResults);
   }
 }
@@ -581,7 +630,27 @@ function bindEvents() {
   });
 
   els.startGameBtn?.addEventListener("click", startGame);
-  els.finishBtn?.addEventListener("click", finishSessionAndShowTop);
+  els.finishBtn?.addEventListener("click", requestFinishGame);
+
+  els.confirmFinishBtn?.addEventListener("click", () => {
+    closeFinishConfirmModal();
+    finishSessionAndShowTop();
+  });
+  els.cancelFinishBtn?.addEventListener("click", () => {
+    closeFinishConfirmModal();
+    resumeGameplay();
+  });
+  els.finishConfirmBackdrop?.addEventListener("click", (event) => {
+    if (event.target === els.finishConfirmBackdrop) {
+      closeFinishConfirmModal();
+      resumeGameplay();
+    }
+  });
+
+  els.closePosterBtn?.addEventListener("click", closePosterModal);
+  els.posterBackdrop?.addEventListener("click", (event) => {
+    if (event.target === els.posterBackdrop) closePosterModal();
+  });
 
   els.speedBtn?.addEventListener("click", () => {
     const steps = GAME_CONFIG.speedSteps;

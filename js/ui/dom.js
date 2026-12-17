@@ -24,6 +24,7 @@ export const els = {
   hudHowtoBtn: document.getElementById("btn-hud-howto"),
   favCount: document.getElementById("hud-fav-count"),
   poolCount: document.getElementById("hud-pool-count"),
+  gameProgressFill: document.getElementById("game-progress-fill"),
   timer: document.getElementById("hud-timer"),
   speedBtn: document.getElementById("btn-hud-speed"),
   pauseBtn: document.getElementById("btn-hud-pause"),
@@ -31,6 +32,16 @@ export const els = {
 
   rulesBackdrop: document.getElementById("rules-modal-backdrop"),
   closeRulesBtn: document.getElementById("btn-close-rules"),
+
+  finishConfirmBackdrop: document.getElementById("finish-confirm-backdrop"),
+  finishConfirmText: document.getElementById("finish-confirm-text"),
+  confirmFinishBtn: document.getElementById("btn-confirm-finish"),
+  cancelFinishBtn: document.getElementById("btn-cancel-finish"),
+
+  posterBackdrop: document.getElementById("poster-modal-backdrop"),
+  posterImg: document.getElementById("poster-preview-img"),
+  posterDownloadBtn: document.getElementById("btn-poster-download"),
+  closePosterBtn: document.getElementById("btn-close-poster"),
 
   resultsTitle: document.getElementById("results-title"),
   resultsBody: document.getElementById("results-body"),

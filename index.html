@@ -69,6 +69,9 @@
         </header>
 
         <main id="game-container" class="playfield">
+          <div class="game-progress-track" aria-hidden="true">
+            <div id="game-progress-fill" class="game-progress-fill"></div>
+          </div>
           <div id="start-overlay" class="menu-overlay">
             <h1 class="menu-title">BubbleQuiz</h1>
             <p class="menu-hint">Лопайте пузыри с любимыми героями и выбирайте лучших в золотых дуэлях</p>
@@ -160,6 +163,33 @@
       </ul>
       <div class="rules-modal__footer">
         <button id="btn-close-rules" type="button" class="rules-close-btn btn-alive">Понятно!</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модальное окно подтверждения досрочного завершения -->
+  <div id="finish-confirm-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="finish-confirm-title">
+    <div class="rules-modal confirm-modal">
+      <h3 id="finish-confirm-title" class="rules-modal__title">Завершить игру досрочно?</h3>
+      <p id="finish-confirm-text" class="rules-modal__desc"></p>
+      <div class="confirm-modal__actions">
+        <button id="btn-confirm-finish" type="button" class="res-btn res-btn--save btn-alive">Завершить</button>
+        <button id="btn-cancel-finish" type="button" class="res-btn res-btn--back btn-alive">Продолжить</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модальное окно предпросмотра PNG-постера ТОПа -->
+  <div id="poster-modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="poster-modal-title">
+    <div class="rules-modal poster-modal">
+      <h3 id="poster-modal-title" class="rules-modal__title">🖼 Ваш ТОП готов</h3>
+      <p class="rules-modal__desc">Зажмите картинку, чтобы сохранить её в галерею, или нажмите «Скачать».</p>
+      <div class="poster-preview-wrap">
+        <img id="poster-preview-img" class="poster-preview-img" alt="ТОП персонажей" />
+      </div>
+      <div class="confirm-modal__actions">
+        <a id="btn-poster-download" class="res-btn res-btn--save btn-alive" download="BubbleQuiz-Top.png">Скачать</a>
+        <button id="btn-close-poster" type="button" class="res-btn res-btn--back btn-alive">Закрыть</button>
       </div>
     </div>
   </div>

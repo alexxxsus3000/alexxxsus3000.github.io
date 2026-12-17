@@ -14,6 +14,7 @@ export class BubblePhysics {
 
     this.bubbles = [];
     this.lastTime = null;
+    this._smoothDt = 1 / 60;
     this.isRunning = false;
     this._rafId = null;
     this._onTick = null;
@@ -103,10 +104,14 @@ export class BubblePhysics {
   _loop(now) {
     if (!this.isRunning) return;
 
-    let dt = (now - this.lastTime) / 1000;
-    if (dt > this.maxDeltaTime) dt = this.maxDeltaTime;
-    if (dt < 0) dt = 0;
+    let rawDt = (now - this.lastTime) / 1000;
+    if (rawDt > this.maxDeltaTime) rawDt = this.maxDeltaTime;
+    if (rawDt < 0) rawDt = 0;
     this.lastTime = now;
+
+    // Сглаживаем dt, чтобы микроскачки FPS не вызывали рывков на высокой скорости
+    this._smoothDt = this._smoothDt * 0.75 + rawDt * 0.25;
+    const dt = this._smoothDt;
 
     const escaped = this.step(dt, now);
     if (typeof this._onTick === "function") {

@@ -259,33 +259,8 @@ async function renderPosterCanvas({ title, subtitle, items, isGlobal, localChara
 }
 
 async function shareOrDownloadCanvas(canvas, fileName, shareTitle) {
-  const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/png"));
-  if (!blob) throw new Error("Canvas toBlob failed");
-
-  if (isTelegramMiniApp() && typeof navigator.share === "function") {
-    try {
-      const file = new File([blob], fileName, { type: "image/png" });
-      if (!navigator.canShare || navigator.canShare({ files: [file] })) {
-        await navigator.share({ title: shareTitle, files: [file] });
-        return { method: "share" };
-      }
-    } catch (err) {
-      if (err?.name === "AbortError") {
-        return { method: "cancelled" };
-      }
-    }
-  }
-
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement("a");
-  link.href = url;
-  link.download = fileName;
-  link.rel = "noopener";
-  document.body.appendChild(link);
-  link.click();
-  link.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 1500);
-  return { method: "download" };
+  const dataUrl = canvas.toDataURL("image/png");
+  return { dataUrl, fileName, shareTitle };
 }
 
 export async function exportPersonalTopImage(list, gameSeconds, localCharacters = []) {
