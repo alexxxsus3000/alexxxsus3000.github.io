@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>BubbleQuiz</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg-bubbles" aria-hidden="true">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <div class="app-shell">
+    <!-- 1. Выбор фандома -->
+    <section id="screen-fandom" class="screen is-active" aria-label="Выбор фандома">
+      <div class="fandom-card">
+        <span class="fandom-badge">
+  <svg class="fandom-badge__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+    <circle cx="10.5" cy="13.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2" />
+    <circle cx="8.2" cy="11.2" r="1.6" fill="currentColor" opacity="0.7" />
+    <circle cx="17.5" cy="6.5" r="3" fill="none" stroke="currentColor" stroke-width="1.8" />
+  </svg>
+  <span>Мыльный рейтинг</span>
+</span>
+        <h1 class="fandom-title">BubbleQuiz</h1>
+        <p class="fandom-subtitle">Выберите вселенную, чтобы собрать свой личный топ персонажей</p>
+        <button id="btn-choose-genshin" type="button" class="fandom-btn btn-alive">
+          Genshin Impact
+        </button>
+      </div>
+    </section>
+
+    <!-- 2. Загрузка -->
+    <section id="screen-loading" class="screen" aria-label="Загрузка">
+      <div class="loading-box">
+        <h2 class="loading-brand">BubbleQuiz</h2>
+        <p id="loading-text" class="loading-label">Надуваем пузыри... 0%</p>
+        <div class="progress-track">
+          <div id="loading-bar" class="progress-fill"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3, 4, 5. Главное меню и игровое окно -->
+    <section id="screen-game" class="screen" aria-label="Игровой экран">
+      <div class="game-layout">
+        <header class="top-hud">
+          <div class="hud-group">
+            <button id="btn-hud-rating" type="button" class="hud-btn hud-btn--primary btn-alive">Рейтинг</button>
+            <button id="btn-hud-howto" type="button" class="hud-btn hud-btn--howto btn-alive">Как играть</button>
+          </div>
+
+          <div class="hud-group">
+            <span class="hud-pill hud-pill--fav">♥ <span id="hud-fav-count">0</span></span>
+            <span class="hud-pill">Пул: <span id="hud-pool-count">0</span></span>
+          </div>
+
+          <div class="hud-group">
+            <span id="hud-timer" class="hud-timer">00:00</span>
+            <button id="btn-hud-speed" type="button" class="hud-btn btn-alive">1x</button>
+            <button id="btn-hud-pause" type="button" class="hud-btn btn-alive">II</button>
+            <button id="btn-hud-reset" type="button" class="hud-btn btn-alive">↺</button>
+          </div>
+        </header>
+
+        <main id="game-container" class="playfield">
+          <div id="start-overlay" class="menu-overlay">
+            <h1 class="menu-title">BubbleQuiz</h1>
+            <p class="menu-hint">Лопайте пузыри с любимыми героями и выбирайте лучших в золотых дуэлях</p>
+            <div class="menu-actions">
+              <button id="btn-start-game" type="button" class="start-btn btn-alive">▶ СТАРТ</button>
+              <button id="btn-menu-rules" type="button" class="rules-ghost-btn btn-alive">Правила игры</button>
+            </div>
+          </div>
+          <div id="bubbles-layer" class="bubbles-layer"></div>
+        </main>
+
+        <footer class="bottom-bar">
+          <button id="btn-finish-game" type="button" class="finish-btn btn-alive">ЗАВЕРШИТЬ ИГРУ</button>
+        </footer>
+      </div>
+    </section>
+
+    <!-- 6. Экран результатов -->
+    <section id="screen-results" class="screen" aria-label="Результаты">
+      <div class="results-card">
+        <div class="results-header">
+          <h2 id="results-title" class="results-title">🏆 Ваш Рейтинг</h2>
+          <span class="results-time">Время прохождения: <span id="results-time-value">00:00</span></span>
+        </div>
+
+        <div id="results-decision-bar" class="results-decision-bar" style="display: none;">
+          <span id="results-decision-text" class="results-decision-text">
+            Отправить этот ТОП в общий рейтинг?
+          </span>
+          <div class="results-decision-actions">
+            <button id="btn-send-global" type="button" class="res-btn res-btn--save btn-alive">
+              Отправить в общий рейтинг
+            </button>
+            <button id="btn-keep-local-only" type="button" class="res-btn res-btn--back btn-alive">
+              Не отправлять
+            </button>
+            <button id="btn-restart-session" type="button" class="res-btn res-btn--global btn-alive">
+              Начать заново
+            </button>
+          </div>
+        </div>
+
+        <div id="results-body" class="results-body">
+          <p class="results-placeholder">Список пуст. Выберите любимых персонажей во время игры.</p>
+        </div>
+
+        <div class="results-footer">
+          <button id="btn-save-personal-html" type="button" class="res-btn res-btn--save btn-alive">
+            Скачать личный ТОП (HTML)
+          </button>
+          <button id="btn-save-global-html" type="button" class="res-btn res-btn--save btn-alive" style="display: none;">
+            Скачать глобальный ТОП (HTML)
+          </button>
+          <button id="btn-my-top" type="button" class="res-btn res-btn--back btn-alive" style="display: none;">
+            Мой ТОП
+          </button>
+          <button id="btn-global-rating" type="button" class="res-btn res-btn--global btn-alive">
+            Глобальный рейтинг
+          </button>
+          <button id="btn-back-menu" type="button" class="res-btn res-btn--back btn-alive">
+            В меню
+          </button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Модальное окно с правилами игры -->
+  <div id="rules-modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="rules-modal-title">
+    <div class="rules-modal">
+      <h3 id="rules-modal-title" class="rules-modal__title">🫧 Правила игры</h3>
+      <ul class="rules-list">
+        <li>
+          <span class="rules-step">1</span>
+          <span><strong>Лопайте только любимчиков:</strong> не нужно кликать подряд на все пузыри — нажимайте только на тех персонажей, которые вам действительно нравятся, чтобы в ваш ТОП попали любимые герои.</span>
+        </li>
+        <li>
+          <span class="rules-step">2</span>
+          <span><strong>Золотые дуэли:</strong> когда всплывают два связанных пузыря в золотой рамке, нажмите на того персонажа из пары, который нравится вам больше — так определяется его точное место в топе.</span>
+        </li>
+        <li>
+          <span class="rules-step">3</span>
+          <span><strong>3 пропуска:</strong> если одиночный пузырь улетает вверх 3 раза подряд без нажатия, персонаж выбывает из текущего пула (под именем виден красный счётчик пропусков).</span>
+        </li>
+        <li>
+          <span class="rules-step">4</span>
+          <span><strong>Завершение:</strong> нажмите «Завершить игру», чтобы сразу увидеть свой ТОП и решить — отправить его в общий рейтинг или начать заново.</span>
+        </li>
+      </ul>
+      <div class="rules-modal__footer">
+        <button id="btn-close-rules" type="button" class="rules-close-btn btn-alive">Понятно!</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

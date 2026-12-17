@@ -1,0 +1,3061 @@
+{
+  "fandom": "webp",
+  "generatedAt": "2026-12-17T15:51:45.722Z",
+  "count": 127,
+  "atlases": [
+    "assets/images/splashGenshin/atlases/atlas-0.webp",
+    "assets/images/splashGenshin/atlases/atlas-1.webp",
+    "assets/images/splashGenshin/atlases/atlas-2.webp",
+    "assets/images/splashGenshin/atlases/atlas-3.webp"
+  ],
+  "characters": [
+    {
+      "id": "aether",
+      "name": "Aether",
+      "image": "assets/images/splashGenshin/webp/Aether.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Aether.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 0,
+        "index": 0,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 0,
+        "index": 0,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "aino",
+      "name": "Aino",
+      "image": "assets/images/splashGenshin/webp/Aino.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Aino.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 0,
+        "index": 1,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 0,
+        "index": 1,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "al_haitham",
+      "name": "Al Haitham",
+      "image": "assets/images/splashGenshin/webp/Al_Haitham.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Al_Haitham.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 0,
+        "index": 2,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 0,
+        "index": 2,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "albedo",
+      "name": "Albedo",
+      "image": "assets/images/splashGenshin/webp/Albedo.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Albedo.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 0,
+        "index": 3,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 0,
+        "index": 3,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "aloy",
+      "name": "Aloy",
+      "image": "assets/images/splashGenshin/webp/Aloy.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Aloy.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 0,
+        "index": 4,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 0,
+        "index": 4,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "alyosha",
+      "name": "Alyosha",
+      "image": "assets/images/splashGenshin/webp/Alyosha.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Alyosha.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 0,
+        "index": 5,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 0,
+        "index": 5,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "amber",
+      "name": "Amber",
+      "image": "assets/images/splashGenshin/webp/Amber.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Amber.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 1,
+        "index": 6,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 1,
+        "index": 6,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "anastasya",
+      "name": "Anastasya",
+      "image": "assets/images/splashGenshin/webp/Anastasya.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Anastasya.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 1,
+        "index": 7,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 1,
+        "index": 7,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "arlecchino",
+      "name": "Arlecchino",
+      "image": "assets/images/splashGenshin/webp/Arlecchino.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Arlecchino.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 1,
+        "index": 8,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 1,
+        "index": 8,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "ayaka",
+      "name": "Ayaka",
+      "image": "assets/images/splashGenshin/webp/Ayaka.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Ayaka.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 1,
+        "index": 9,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 1,
+        "index": 9,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "ayato",
+      "name": "Ayato",
+      "image": "assets/images/splashGenshin/webp/Ayato.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Ayato.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 1,
+        "index": 10,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 1,
+        "index": 10,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "bai_zhu",
+      "name": "Bai Zhu",
+      "image": "assets/images/splashGenshin/webp/Bai_Zhu.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Bai_Zhu.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 1,
+        "index": 11,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 1,
+        "index": 11,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "barbara",
+      "name": "Barbara",
+      "image": "assets/images/splashGenshin/webp/Barbara.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Barbara.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 2,
+        "index": 12,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 2,
+        "index": 12,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "bei_dou",
+      "name": "Bei Dou",
+      "image": "assets/images/splashGenshin/webp/Bei_Dou.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Bei_Dou.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 2,
+        "index": 13,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 2,
+        "index": 13,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "bennett",
+      "name": "Bennett",
+      "image": "assets/images/splashGenshin/webp/Bennett.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Bennett.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 2,
+        "index": 14,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 2,
+        "index": 14,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "candace",
+      "name": "Candace",
+      "image": "assets/images/splashGenshin/webp/Candace.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Candace.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 2,
+        "index": 15,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 2,
+        "index": 15,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "charlotte",
+      "name": "Charlotte",
+      "image": "assets/images/splashGenshin/webp/Charlotte.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Charlotte.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 2,
+        "index": 16,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 2,
+        "index": 16,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "chasca",
+      "name": "Chasca",
+      "image": "assets/images/splashGenshin/webp/Chasca.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Chasca.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 2,
+        "index": 17,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 2,
+        "index": 17,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "chevreuse",
+      "name": "Chevreuse",
+      "image": "assets/images/splashGenshin/webp/Chevreuse.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Chevreuse.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 3,
+        "index": 18,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 3,
+        "index": 18,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "chiori",
+      "name": "Chiori",
+      "image": "assets/images/splashGenshin/webp/Chiori.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Chiori.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 3,
+        "index": 19,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 3,
+        "index": 19,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "chong_yun",
+      "name": "Chong Yun",
+      "image": "assets/images/splashGenshin/webp/Chong_Yun.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Chong_Yun.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 3,
+        "index": 20,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 3,
+        "index": 20,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "citlali",
+      "name": "Citlali",
+      "image": "assets/images/splashGenshin/webp/Citlali.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Citlali.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 3,
+        "index": 21,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 3,
+        "index": 21,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "clorinde",
+      "name": "Clorinde",
+      "image": "assets/images/splashGenshin/webp/Clorinde.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Clorinde.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 3,
+        "index": 22,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 3,
+        "index": 22,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "collei",
+      "name": "Collei",
+      "image": "assets/images/splashGenshin/webp/Collei.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Collei.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 3,
+        "index": 23,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 3,
+        "index": 23,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "columbina",
+      "name": "Columbina",
+      "image": "assets/images/splashGenshin/webp/Columbina.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Columbina.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 4,
+        "index": 24,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 4,
+        "index": 24,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "cyno",
+      "name": "Cyno",
+      "image": "assets/images/splashGenshin/webp/Cyno.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Cyno.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 4,
+        "index": 25,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 4,
+        "index": 25,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "dahlia",
+      "name": "Dahlia",
+      "image": "assets/images/splashGenshin/webp/Dahlia.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Dahlia.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 4,
+        "index": 26,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 4,
+        "index": 26,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "dainsleif",
+      "name": "Dainsleif",
+      "image": "assets/images/splashGenshin/webp/Dainsleif.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Dainsleif.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 4,
+        "index": 27,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 4,
+        "index": 27,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "danica",
+      "name": "Danica",
+      "image": "assets/images/splashGenshin/webp/Danica.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Danica.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 4,
+        "index": 28,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 4,
+        "index": 28,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "dehya",
+      "name": "Dehya",
+      "image": "assets/images/splashGenshin/webp/Dehya.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Dehya.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 4,
+        "index": 29,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 4,
+        "index": 29,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "diluc",
+      "name": "Diluc",
+      "image": "assets/images/splashGenshin/webp/Diluc.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Diluc.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 5,
+        "index": 30,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 5,
+        "index": 30,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "diona",
+      "name": "Diona",
+      "image": "assets/images/splashGenshin/webp/Diona.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Diona.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 5,
+        "index": 31,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 5,
+        "index": 31,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "dori",
+      "name": "Dori",
+      "image": "assets/images/splashGenshin/webp/Dori.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Dori.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 5,
+        "index": 32,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 5,
+        "index": 32,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "durin",
+      "name": "Durin",
+      "image": "assets/images/splashGenshin/webp/Durin.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Durin.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 5,
+        "index": 33,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 5,
+        "index": 33,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "emilie",
+      "name": "Emilie",
+      "image": "assets/images/splashGenshin/webp/Emilie.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Emilie.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 5,
+        "index": 34,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 5,
+        "index": 34,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "escoffier",
+      "name": "Escoffier",
+      "image": "assets/images/splashGenshin/webp/Escoffier.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Escoffier.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 5,
+        "index": 35,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-0.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 5,
+        "index": 35,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "eula",
+      "name": "Eula",
+      "image": "assets/images/splashGenshin/webp/Eula.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Eula.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 0,
+        "index": 0,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 0,
+        "index": 0,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "faruzan",
+      "name": "Faruzan",
+      "image": "assets/images/splashGenshin/webp/Faruzan.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Faruzan.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 0,
+        "index": 1,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 0,
+        "index": 1,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "fischl",
+      "name": "Fischl",
+      "image": "assets/images/splashGenshin/webp/Fischl.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Fischl.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 0,
+        "index": 2,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 0,
+        "index": 2,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "flins",
+      "name": "Flins",
+      "image": "assets/images/splashGenshin/webp/Flins.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Flins.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 0,
+        "index": 3,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 0,
+        "index": 3,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "freminet",
+      "name": "Freminet",
+      "image": "assets/images/splashGenshin/webp/Freminet.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Freminet.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 0,
+        "index": 4,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 0,
+        "index": 4,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "furina",
+      "name": "Furina",
+      "image": "assets/images/splashGenshin/webp/Furina.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Furina.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 0,
+        "index": 5,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 0,
+        "index": 5,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming",
+      "image": "assets/images/splashGenshin/webp/Gaming.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Gaming.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 1,
+        "index": 6,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 1,
+        "index": 6,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "gan_yu",
+      "name": "Gan Yu",
+      "image": "assets/images/splashGenshin/webp/Gan_Yu.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Gan_Yu.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 1,
+        "index": 7,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 1,
+        "index": 7,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "gorou",
+      "name": "Gorou",
+      "image": "assets/images/splashGenshin/webp/Gorou.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Gorou.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 1,
+        "index": 8,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 1,
+        "index": 8,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "heizou",
+      "name": "Heizou",
+      "image": "assets/images/splashGenshin/webp/Heizou.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Heizou.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 1,
+        "index": 9,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 1,
+        "index": 9,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "hutao",
+      "name": "Hutao",
+      "image": "assets/images/splashGenshin/webp/Hutao.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Hutao.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 1,
+        "index": 10,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 1,
+        "index": 10,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "iansan",
+      "name": "Iansan",
+      "image": "assets/images/splashGenshin/webp/Iansan.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Iansan.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 1,
+        "index": 11,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 1,
+        "index": 11,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "ifa",
+      "name": "Ifa",
+      "image": "assets/images/splashGenshin/webp/Ifa.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Ifa.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 2,
+        "index": 12,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 2,
+        "index": 12,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "illuga",
+      "name": "Illuga",
+      "image": "assets/images/splashGenshin/webp/Illuga.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Illuga.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 2,
+        "index": 13,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 2,
+        "index": 13,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "ineffa",
+      "name": "Ineffa",
+      "image": "assets/images/splashGenshin/webp/Ineffa.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Ineffa.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 2,
+        "index": 14,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 2,
+        "index": 14,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "itto",
+      "name": "Itto",
+      "image": "assets/images/splashGenshin/webp/Itto.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Itto.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 2,
+        "index": 15,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 2,
+        "index": 15,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "jahoda",
+      "name": "Jahoda",
+      "image": "assets/images/splashGenshin/webp/Jahoda.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Jahoda.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 2,
+        "index": 16,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 2,
+        "index": 16,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "jean",
+      "name": "Jean",
+      "image": "assets/images/splashGenshin/webp/Jean.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Jean.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 2,
+        "index": 17,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 2,
+        "index": 17,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "kachina",
+      "name": "Kachina",
+      "image": "assets/images/splashGenshin/webp/Kachina.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Kachina.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 3,
+        "index": 18,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 3,
+        "index": 18,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "kaeya",
+      "name": "Kaeya",
+      "image": "assets/images/splashGenshin/webp/Kaeya.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Kaeya.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 3,
+        "index": 19,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 3,
+        "index": 19,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "kaveh",
+      "name": "Kaveh",
+      "image": "assets/images/splashGenshin/webp/Kaveh.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Kaveh.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 3,
+        "index": 20,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 3,
+        "index": 20,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "kazuha",
+      "name": "Kazuha",
+      "image": "assets/images/splashGenshin/webp/Kazuha.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Kazuha.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 3,
+        "index": 21,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 3,
+        "index": 21,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "ke_qing",
+      "name": "Ke Qing",
+      "image": "assets/images/splashGenshin/webp/Ke_Qing.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Ke_Qing.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 3,
+        "index": 22,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 3,
+        "index": 22,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "kinich",
+      "name": "Kinich",
+      "image": "assets/images/splashGenshin/webp/Kinich.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Kinich.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 3,
+        "index": 23,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 3,
+        "index": 23,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "kirara",
+      "name": "Kirara",
+      "image": "assets/images/splashGenshin/webp/Kirara.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Kirara.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 4,
+        "index": 24,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 4,
+        "index": 24,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "klee",
+      "name": "Klee",
+      "image": "assets/images/splashGenshin/webp/Klee.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Klee.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 4,
+        "index": 25,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 4,
+        "index": 25,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "kokomi",
+      "name": "Kokomi",
+      "image": "assets/images/splashGenshin/webp/Kokomi.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Kokomi.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 4,
+        "index": 26,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 4,
+        "index": 26,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "kuki",
+      "name": "Kuki",
+      "image": "assets/images/splashGenshin/webp/Kuki.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Kuki.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 4,
+        "index": 27,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 4,
+        "index": 27,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "lanyan",
+      "name": "Lanyan",
+      "image": "assets/images/splashGenshin/webp/Lanyan.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Lanyan.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 4,
+        "index": 28,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 4,
+        "index": 28,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "lauma",
+      "name": "Lauma",
+      "image": "assets/images/splashGenshin/webp/Lauma.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Lauma.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 4,
+        "index": 29,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 4,
+        "index": 29,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "layla",
+      "name": "Layla",
+      "image": "assets/images/splashGenshin/webp/Layla.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Layla.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 5,
+        "index": 30,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 5,
+        "index": 30,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "linnea",
+      "name": "Linnea",
+      "image": "assets/images/splashGenshin/webp/Linnea.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Linnea.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 5,
+        "index": 31,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 5,
+        "index": 31,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "lisa",
+      "name": "Lisa",
+      "image": "assets/images/splashGenshin/webp/Lisa.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Lisa.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 5,
+        "index": 32,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 5,
+        "index": 32,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "lohen",
+      "name": "Lohen",
+      "image": "assets/images/splashGenshin/webp/Lohen.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Lohen.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 5,
+        "index": 33,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 5,
+        "index": 33,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "lumine",
+      "name": "Lumine",
+      "image": "assets/images/splashGenshin/webp/Lumine.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Lumine.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 5,
+        "index": 34,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 5,
+        "index": 34,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "lynette",
+      "name": "Lynette",
+      "image": "assets/images/splashGenshin/webp/Lynette.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Lynette.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 5,
+        "index": 35,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-1.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 5,
+        "index": 35,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "lyney",
+      "name": "Lyney",
+      "image": "assets/images/splashGenshin/webp/Lyney.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Lyney.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 0,
+        "index": 0,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 0,
+        "index": 0,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "mavuika",
+      "name": "Mavuika",
+      "image": "assets/images/splashGenshin/webp/Mavuika.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Mavuika.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 0,
+        "index": 1,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 0,
+        "index": 1,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "mika",
+      "name": "Mika",
+      "image": "assets/images/splashGenshin/webp/Mika.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Mika.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 0,
+        "index": 2,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 0,
+        "index": 2,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "mitya",
+      "name": "Mitya",
+      "image": "assets/images/splashGenshin/webp/Mitya.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Mitya.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 0,
+        "index": 3,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 0,
+        "index": 3,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "mizuki",
+      "name": "Mizuki",
+      "image": "assets/images/splashGenshin/webp/Mizuki.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Mizuki.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 0,
+        "index": 4,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 0,
+        "index": 4,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "mona",
+      "name": "Mona",
+      "image": "assets/images/splashGenshin/webp/Mona.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Mona.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 0,
+        "index": 5,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 0,
+        "index": 5,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "mualani",
+      "name": "Mualani",
+      "image": "assets/images/splashGenshin/webp/Mualani.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Mualani.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 1,
+        "index": 6,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 1,
+        "index": 6,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "nahida",
+      "name": "Nahida",
+      "image": "assets/images/splashGenshin/webp/Nahida.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Nahida.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 1,
+        "index": 7,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 1,
+        "index": 7,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "navia",
+      "name": "Navia",
+      "image": "assets/images/splashGenshin/webp/Navia.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Navia.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 1,
+        "index": 8,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 1,
+        "index": 8,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "nefer",
+      "name": "Nefer",
+      "image": "assets/images/splashGenshin/webp/Nefer.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Nefer.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 1,
+        "index": 9,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 1,
+        "index": 9,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "neuvillette",
+      "name": "Neuvillette",
+      "image": "assets/images/splashGenshin/webp/Neuvillette.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Neuvillette.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 1,
+        "index": 10,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 1,
+        "index": 10,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "nicole",
+      "name": "Nicole",
+      "image": "assets/images/splashGenshin/webp/Nicole.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Nicole.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 1,
+        "index": 11,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 1,
+        "index": 11,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "nilou",
+      "name": "Nilou",
+      "image": "assets/images/splashGenshin/webp/Nilou.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Nilou.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 2,
+        "index": 12,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 2,
+        "index": 12,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "ning_guang",
+      "name": "Ning Guang",
+      "image": "assets/images/splashGenshin/webp/Ning_Guang.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Ning_Guang.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 2,
+        "index": 13,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 2,
+        "index": 13,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "noelle",
+      "name": "Noelle",
+      "image": "assets/images/splashGenshin/webp/Noelle.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Noelle.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 2,
+        "index": 14,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 2,
+        "index": 14,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "odette",
+      "name": "Odette",
+      "image": "assets/images/splashGenshin/webp/Odette.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Odette.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 2,
+        "index": 15,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 2,
+        "index": 15,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "ororon",
+      "name": "Ororon",
+      "image": "assets/images/splashGenshin/webp/Ororon.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Ororon.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 2,
+        "index": 16,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 2,
+        "index": 16,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "prune",
+      "name": "Prune",
+      "image": "assets/images/splashGenshin/webp/Prune.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Prune.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 2,
+        "index": 17,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 2,
+        "index": 17,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "qiqi",
+      "name": "Qiqi",
+      "image": "assets/images/splashGenshin/webp/Qiqi.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Qiqi.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 3,
+        "index": 18,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 3,
+        "index": 18,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "raiden",
+      "name": "Raiden",
+      "image": "assets/images/splashGenshin/webp/Raiden.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Raiden.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 3,
+        "index": 19,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 3,
+        "index": 19,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "razor",
+      "name": "Razor",
+      "image": "assets/images/splashGenshin/webp/Razor.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Razor.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 3,
+        "index": 20,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 3,
+        "index": 20,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "rosaria",
+      "name": "Rosaria",
+      "image": "assets/images/splashGenshin/webp/Rosaria.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Rosaria.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 3,
+        "index": 21,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 3,
+        "index": 21,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "sandrone",
+      "name": "Sandrone",
+      "image": "assets/images/splashGenshin/webp/Sandrone.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Sandrone.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 3,
+        "index": 22,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 3,
+        "index": 22,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "sara",
+      "name": "Sara",
+      "image": "assets/images/splashGenshin/webp/Sara.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Sara.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 3,
+        "index": 23,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 3,
+        "index": 23,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "sayu",
+      "name": "Sayu",
+      "image": "assets/images/splashGenshin/webp/Sayu.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Sayu.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 4,
+        "index": 24,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 4,
+        "index": 24,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "sethos",
+      "name": "Sethos",
+      "image": "assets/images/splashGenshin/webp/Sethos.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Sethos.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 4,
+        "index": 25,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 4,
+        "index": 25,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "shen_he",
+      "name": "Shen He",
+      "image": "assets/images/splashGenshin/webp/Shen_He.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Shen_He.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 4,
+        "index": 26,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 4,
+        "index": 26,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "sigewinne",
+      "name": "Sigewinne",
+      "image": "assets/images/splashGenshin/webp/Sigewinne.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Sigewinne.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 4,
+        "index": 27,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 4,
+        "index": 27,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "skirk",
+      "name": "Skirk",
+      "image": "assets/images/splashGenshin/webp/Skirk.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Skirk.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 4,
+        "index": 28,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 4,
+        "index": 28,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "sucrose",
+      "name": "Sucrose",
+      "image": "assets/images/splashGenshin/webp/Sucrose.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Sucrose.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 4,
+        "index": 29,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 4,
+        "index": 29,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "tartaglia",
+      "name": "Tartaglia",
+      "image": "assets/images/splashGenshin/webp/Tartaglia.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Tartaglia.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 5,
+        "index": 30,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 5,
+        "index": 30,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "thoma",
+      "name": "Thoma",
+      "image": "assets/images/splashGenshin/webp/Thoma.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Thoma.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 5,
+        "index": 31,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 5,
+        "index": 31,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "tighnari",
+      "name": "Tighnari",
+      "image": "assets/images/splashGenshin/webp/Tighnari.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Tighnari.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 5,
+        "index": 32,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 5,
+        "index": 32,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "valeriy",
+      "name": "Valeriy",
+      "image": "assets/images/splashGenshin/webp/Valeriy.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Valeriy.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 5,
+        "index": 33,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 5,
+        "index": 33,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "varesa",
+      "name": "Varesa",
+      "image": "assets/images/splashGenshin/webp/Varesa.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Varesa.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 5,
+        "index": 34,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 5,
+        "index": 34,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "varka",
+      "name": "Varka",
+      "image": "assets/images/splashGenshin/webp/Varka.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Varka.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 5,
+        "index": 35,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-2.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 5,
+        "index": 35,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "venti",
+      "name": "Venti",
+      "image": "assets/images/splashGenshin/webp/Venti.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Venti.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 0,
+        "index": 0,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 0,
+        "index": 0,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "vesna",
+      "name": "Vesna",
+      "image": "assets/images/splashGenshin/webp/Vesna.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Vesna.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 0,
+        "index": 1,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 0,
+        "index": 1,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "vodyanitsa",
+      "name": "Vodyanitsa",
+      "image": "assets/images/splashGenshin/webp/Vodyanitsa.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Vodyanitsa.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 0,
+        "index": 2,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 0,
+        "index": 2,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "wanderer",
+      "name": "Wanderer",
+      "image": "assets/images/splashGenshin/webp/Wanderer.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Wanderer.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 0,
+        "index": 3,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 0,
+        "index": 3,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "wriothesley",
+      "name": "Wriothesley",
+      "image": "assets/images/splashGenshin/webp/Wriothesley.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Wriothesley.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 0,
+        "index": 4,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 0,
+        "index": 4,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "xiang_ling",
+      "name": "Xiang Ling",
+      "image": "assets/images/splashGenshin/webp/Xiang_Ling.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Xiang_Ling.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 0,
+        "index": 5,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 0,
+        "index": 5,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "xianyun",
+      "name": "Xianyun",
+      "image": "assets/images/splashGenshin/webp/Xianyun.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Xianyun.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 1,
+        "index": 6,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 1,
+        "index": 6,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "xiao",
+      "name": "Xiao",
+      "image": "assets/images/splashGenshin/webp/Xiao.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Xiao.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 1,
+        "index": 7,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 1,
+        "index": 7,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "xilonen",
+      "name": "Xilonen",
+      "image": "assets/images/splashGenshin/webp/Xilonen.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Xilonen.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 1,
+        "index": 8,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 1,
+        "index": 8,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "xin_yan",
+      "name": "Xin Yan",
+      "image": "assets/images/splashGenshin/webp/Xin_Yan.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Xin_Yan.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 1,
+        "index": 9,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 1,
+        "index": 9,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "xing_qiu",
+      "name": "Xing Qiu",
+      "image": "assets/images/splashGenshin/webp/Xing_Qiu.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Xing_Qiu.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 1,
+        "index": 10,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 1,
+        "index": 10,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "yae_miko",
+      "name": "Yae Miko",
+      "image": "assets/images/splashGenshin/webp/Yae_Miko.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Yae_Miko.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 1,
+        "index": 11,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 1,
+        "index": 11,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "yan_fei",
+      "name": "Yan Fei",
+      "image": "assets/images/splashGenshin/webp/Yan_Fei.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Yan_Fei.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 2,
+        "index": 12,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 2,
+        "index": 12,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "yao_yao",
+      "name": "Yao Yao",
+      "image": "assets/images/splashGenshin/webp/Yao_yao.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Yao_yao.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 2,
+        "index": 13,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 1,
+        "row": 2,
+        "index": 13,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "ye_lan",
+      "name": "Ye Lan",
+      "image": "assets/images/splashGenshin/webp/Ye_Lan.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Ye_Lan.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 2,
+        "index": 14,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 2,
+        "row": 2,
+        "index": 14,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "yoimiya",
+      "name": "Yoimiya",
+      "image": "assets/images/splashGenshin/webp/Yoimiya.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Yoimiya.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 2,
+        "index": 15,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 3,
+        "row": 2,
+        "index": 15,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "yun_jin",
+      "name": "Yun Jin",
+      "image": "assets/images/splashGenshin/webp/Yun_Jin.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Yun_Jin.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 2,
+        "index": 16,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 4,
+        "row": 2,
+        "index": 16,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "zhong_li",
+      "name": "Zhong Li",
+      "image": "assets/images/splashGenshin/webp/Zhong_Li.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Zhong_Li.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 2,
+        "index": 17,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 5,
+        "row": 2,
+        "index": 17,
+        "cellSize": 160
+      }
+    },
+    {
+      "id": "zi_bai",
+      "name": "Zi Bai",
+      "image": "assets/images/splashGenshin/webp/Zi_Bai.webp",
+      "bubbleImage": "assets/images/splashGenshin/webp/Zi_Bai.webp",
+      "sprite": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 3,
+        "index": 18,
+        "cellSize": 160
+      },
+      "atlas": {
+        "atlas": "assets/images/splashGenshin/atlases/atlas-3.webp",
+        "cols": 6,
+        "rows": 6,
+        "col": 0,
+        "row": 3,
+        "index": 18,
+        "cellSize": 160
+      }
+    }
+  ]
+}

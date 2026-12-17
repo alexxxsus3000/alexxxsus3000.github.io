@@ -1,0 +1,14 @@
+{
+  "name": "bubblequiz",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:atlases": "node scripts/build-atlases.js",
+    "archive:season": "node scripts/archive-season.js",
+    "bot": "node --env-file=.env bot/bot.js"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  }
+}
